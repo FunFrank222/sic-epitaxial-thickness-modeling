@@ -1,0 +1,58 @@
+{
+  "estimates": [
+    {
+      "sample": "attachment_1",
+      "material": "SiC",
+      "incident_angle_deg": 10.0,
+      "refractive_index": 2.65,
+      "fit_range_cm1": "1200-4000",
+      "dominant_frequency_cm": 0.003987845929831432,
+      "fringe_period_cm1": 250.76194456746993,
+      "thickness_um": 7.540443855182503
+    },
+    {
+      "sample": "attachment_2",
+      "material": "SiC",
+      "incident_angle_deg": 15.0,
+      "refractive_index": 2.65,
+      "fit_range_cm1": "1200-4000",
+      "dominant_frequency_cm": 0.003956196358959754,
+      "fringe_period_cm1": 252.76804012400967,
+      "thickness_um": 7.500380036975475
+    },
+    {
+      "sample": "attachment_3",
+      "material": "Si",
+      "incident_angle_deg": 10.0,
+      "refractive_index": 3.42,
+      "fit_range_cm1": "400-3000",
+      "dominant_frequency_cm": 0.0025477909989576747,
+      "fringe_period_cm1": 392.49687294174026,
+      "thickness_um": 3.7296513238872606
+    },
+    {
+      "sample": "attachment_4",
+      "material": "Si",
+      "incident_angle_deg": 15.0,
+      "refractive_index": 3.42,
+      "fit_range_cm1": "400-3000",
+      "dominant_frequency_cm": 0.0025319662101442727,
+      "fringe_period_cm1": 394.9499783976262,
+      "thickness_um": 3.712350886792039
+    }
+  ],
+  "summary": [
+    {
+      "material": "SiC",
+      "mean_thickness_um": 7.520411946078989,
+      "angle_difference_um": 0.04006381820702831,
+      "relative_angle_difference_pct": 0.5327343567650824
+    },
+    {
+      "material": "Si",
+      "mean_thickness_um": 3.72100110533965,
+      "angle_difference_um": 0.017300437095221444,
+      "relative_angle_difference_pct": 0.4649403911865345
+    }
+  ]
+}
